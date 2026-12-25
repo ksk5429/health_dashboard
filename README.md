@@ -1,7 +1,7 @@
 # Health Dashboard (published pages)
 
 > **Status, 25 December 2026:** a finished snapshot; the data end in April 2026 and nothing is added any more.
-> The pages were rebuilt on 25 December 2026. Until then the creatinine chart also showed the BUN/creatinine ratio (13) as a creatinine value, and the AST and ALT charts were empty.
+> The pages were rebuilt on 25 December 2026. Until then the creatinine chart also showed the BUN/creatinine ratio (13) as a creatinine value, and the AST and ALT charts were empty. Some limits also had wrong names (an HDL of 40 was called "low risk"; below it lies the risk).
 > Checked by an AI agent, who opened every page and compared the blood values with the table; not checked by a person.
 
 This repository holds only the finished web pages: [ksk5429.github.io/health_dashboard](https://ksk5429.github.io/health_dashboard/).
